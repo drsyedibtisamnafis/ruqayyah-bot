@@ -1,0 +1,440 @@
+{
+ "default_topic": "rulings",
+ "topics": {
+  "ease": {
+   "keywords": [],
+   "seo": "ease and concessions in Islamic law",
+   "tags": [
+    "#islamiclaw",
+    "#sunnah",
+    "#deen",
+    "#muslimreminder"
+   ],
+   "hooks": [
+    "Islam never asks the impossible 🤍",
+    "The ease built into Islamic law 📖",
+    "Struggling with worship? Read this 🌙"
+   ]
+  },
+  "fasting": {
+   "keywords": [],
+   "seo": "the fiqh of fasting",
+   "tags": [
+    "#ramadan",
+    "#fasting",
+    "#sawm",
+    "#ramadanreminder"
+   ],
+   "hooks": [
+    "Fasting rules made simple 🌙",
+    "What every Muslim should know about fasting 📖"
+   ]
+  },
+  "usul": {
+   "keywords": [],
+   "seo": "the sources of Islamic law",
+   "tags": [
+    "#usulalfiqh",
+    "#quranandsunnah",
+    "#islamicknowledge",
+    "#shariah"
+   ],
+   "hooks": [
+    "Where do Islamic rulings come from? 📖",
+    "The 4 sources of Islamic law, simply 💡"
+   ]
+  },
+  "shura": {
+   "keywords": [],
+   "seo": "shura and consultation in Islam",
+   "tags": [
+    "#shura",
+    "#leadership",
+    "#islamicgovernance",
+    "#sunnah"
+   ],
+   "hooks": [
+    "The Islamic secret to better decisions 💡",
+    "Why the Prophet ﷺ consulted others 🤍"
+   ]
+  },
+  "governance": {
+   "keywords": [],
+   "seo": "Islamic governance and leadership",
+   "tags": [
+    "#islamicgovernance",
+    "#leadership",
+    "#justice",
+    "#siyasah"
+   ],
+   "hooks": [
+    "What Islam teaches every leader 📖",
+    "Power in Islam = responsibility 💡",
+    "Leadership, the Prophetic way 🤍"
+   ]
+  },
+  "justice": {
+   "keywords": [],
+   "seo": "justice in Islam",
+   "tags": [
+    "#justice",
+    "#adl",
+    "#islamiclaw",
+    "#quran"
+   ],
+   "hooks": [
+    "Justice even for those who hate you 📖",
+    "The Islamic standard of justice ⚖️"
+   ]
+  },
+  "mediation": {
+   "keywords": [],
+   "seo": "mediation and peacemaking in Islam",
+   "tags": [
+    "#peacemaking",
+    "#reconciliation",
+    "#mediation",
+    "#ummah"
+   ],
+   "hooks": [
+    "Better than voluntary fasting and charity? 🤍",
+    "The Islamic way to end a fight 🌿"
+   ]
+  },
+  "family": {
+   "keywords": [],
+   "seo": "Islamic family law",
+   "tags": [
+    "#islamicfamily",
+    "#muslimmarriage",
+    "#nikah",
+    "#familyvalues"
+   ],
+   "hooks": [
+    "What Islamic family law really says 📖",
+    "Before you give up on a marriage 🤍"
+   ]
+  },
+  "humanrights": {
+   "keywords": [],
+   "seo": "human rights in Islam",
+   "tags": [
+    "#humanrights",
+    "#humandignity",
+    "#maqasid",
+    "#justice"
+   ],
+   "hooks": [
+    "Human rights, 1400 years ago 📖",
+    "Every human has dignity from Allah 🤍"
+   ]
+  },
+  "international": {
+   "keywords": [],
+   "seo": "Islam and international relations",
+   "tags": [
+    "#internationalrelations",
+    "#peace",
+    "#diplomacy",
+    "#islamichistory"
+   ],
+   "hooks": [
+    "Islam's rules for peace between nations 🕊️",
+    "How Islam treats people of other faiths 🤍"
+   ]
+  },
+  "contracts": {
+   "keywords": [],
+   "seo": "contracts and promises in Islamic law",
+   "tags": [
+    "#islamicfinance",
+    "#contracts",
+    "#honesty",
+    "#halal"
+   ],
+   "hooks": [
+    "Keep your word: it's worship 🤝",
+    "The Quran's rule for every contract 📖"
+   ]
+  },
+  "transactions": {
+   "keywords": [],
+   "seo": "halal transactions and trade",
+   "tags": [
+    "#halalbusiness",
+    "#islamicfinance",
+    "#honesty",
+    "#halal"
+   ],
+   "hooks": [
+    "Is your deal halal? Check this 💡",
+    "Honest trade, the Sunnah way 🤝"
+   ]
+  },
+  "maqasid": {
+   "keywords": [],
+   "seo": "the goals of the Shariah",
+   "tags": [
+    "#maqasid",
+    "#shariah",
+    "#justice",
+    "#quran"
+   ],
+   "hooks": [
+    "The goals behind every Islamic ruling 💡",
+    "One verse that sums up the Shariah 📖"
+   ]
+  },
+  "salah": {
+   "keywords": [],
+   "seo": "the fiqh of salah",
+   "tags": [
+    "#salah",
+    "#prayer",
+    "#namaz",
+    "#sunnah"
+   ],
+   "hooks": [
+    "Pray it right, pray it on time 🕌",
+    "Salah rules every Muslim should know 📖"
+   ]
+  },
+  "inheritance": {
+   "keywords": [],
+   "seo": "Islamic inheritance and wills",
+   "tags": [
+    "#inheritance",
+    "#islamicwill",
+    "#wasiyyah",
+    "#womensrights"
+   ],
+   "hooks": [
+    "Islam gave women inheritance first 📖",
+    "Have you written your Islamic will? 💡"
+   ]
+  },
+  "maxims": {
+   "keywords": [],
+   "seo": "legal maxims of fiqh",
+   "tags": [
+    "#qawaidfiqhiyyah",
+    "#islamiclaw",
+    "#fiqh",
+    "#islamicknowledge"
+   ],
+   "hooks": [
+    "One rule that solves 100 fiqh questions 💡",
+    "Legal maxims every Muslim should know 📖"
+   ]
+  },
+  "madhhab": {
+   "keywords": [],
+   "seo": "the four Sunni madhhabs",
+   "tags": [
+    "#madhhab",
+    "#ahlussunnah",
+    "#hanafi",
+    "#shafii"
+   ],
+   "hooks": [
+    "Why do the 4 madhhabs differ? 📖",
+    "Respect all 4 schools of fiqh 🤍"
+   ]
+  },
+  "taharah": {
+   "keywords": [],
+   "seo": "purification in Islam",
+   "tags": [
+    "#wudu",
+    "#taharah",
+    "#cleanliness",
+    "#sunnah"
+   ],
+   "hooks": [
+    "Purity: half of your faith 💧",
+    "Wudu & tayammum made simple 📖"
+   ]
+  },
+  "privacy": {
+   "keywords": [],
+   "seo": "privacy rights in Islam",
+   "tags": [
+    "#privacy",
+    "#islamicmanners",
+    "#adab",
+    "#humanrights"
+   ],
+   "hooks": [
+    "Islam protected privacy first 🔒",
+    "Ask before you enter, even online 📖"
+   ]
+  },
+  "life": {
+   "keywords": [],
+   "seo": "the sanctity of life in Islam",
+   "tags": [
+    "#sanctityoflife",
+    "#maqasid",
+    "#humanrights",
+    "#quran"
+   ],
+   "hooks": [
+    "Save one life = save all mankind 🤍",
+    "How much Islam values one life 📖"
+   ]
+  },
+  "hajj": {
+   "keywords": [],
+   "seo": "the fiqh of Hajj",
+   "tags": [
+    "#hajj",
+    "#umrah",
+    "#makkah",
+    "#hajj2027"
+   ],
+   "hooks": [
+    "Is Hajj obligatory on you yet? 🕋",
+    "Hajj rulings made simple 📖"
+   ]
+  },
+  "zakat": {
+   "keywords": [],
+   "seo": "the fiqh of zakat",
+   "tags": [
+    "#zakat",
+    "#charity",
+    "#sadaqah",
+    "#islamicfinance"
+   ],
+   "hooks": [
+    "Zakat made simple in 1 minute 💡",
+    "Who can receive your zakat? 📖"
+   ]
+  },
+  "knowledge": {
+   "keywords": [],
+   "seo": "seeking Islamic knowledge",
+   "tags": [
+    "#islamicknowledge",
+    "#seekknowledge",
+    "#ilm",
+    "#muslimwomen"
+   ],
+   "hooks": [
+    "Start learning fiqh today 📖",
+    "Knowledge is a duty, not a hobby 💡"
+   ]
+  },
+  "pillars": {
+   "keywords": [],
+   "seo": "the five pillars of Islam",
+   "tags": [
+    "#fivepillars",
+    "#islam",
+    "#deen",
+    "#muslim"
+   ],
+   "hooks": [
+    "The 5 pillars every fiqh book is built on 🕌",
+    "Which pillar needs your care? 💡"
+   ]
+  },
+  "rulings": {
+   "keywords": [],
+   "seo": "halal, haram and the five rulings",
+   "tags": [
+    "#halal",
+    "#haram",
+    "#fiqh",
+    "#islamicknowledge"
+   ],
+   "hooks": [
+    "Not everything is halal or haram 💡",
+    "The 5 types of Islamic rulings 📖"
+   ]
+  },
+  "labour": {
+   "keywords": [],
+   "seo": "workers' rights in Islam",
+   "tags": [
+    "#workersrights",
+    "#halalbusiness",
+    "#justice",
+    "#sunnah"
+   ],
+   "hooks": [
+    "Pay them before their sweat dries 💡",
+    "Workers' rights, the Islamic way 🤝"
+   ]
+  },
+  "property": {
+   "keywords": [],
+   "seo": "property rights in Islam",
+   "tags": [
+    "#propertyrights",
+    "#inheritance",
+    "#justice",
+    "#womensrights"
+   ],
+   "hooks": [
+    "Taking a sister's share? Read this ⚠️",
+    "Islam protects what's yours 📖"
+   ]
+  }
+ },
+ "niche_tags": [
+  "#fiqh",
+  "#islamiclaw",
+  "#shariah",
+  "#ahlussunnah",
+  "#islamicknowledge"
+ ],
+ "kinds": {
+  "verse": {
+   "niche_tags": [
+    "#fiqh",
+    "#quran",
+    "#islamiclaw",
+    "#shariah",
+    "#ahlussunnah"
+   ],
+   "seo_templates": [
+    "Fiqh from the Quran: what {author} teaches about {seo}, explained simply with one practical step.",
+    "Islamic law made easy: {author} on {seo}, following Ahl al-Sunnah wal-Jama'ah and the four madhhabs.",
+    "Shariah in one minute: {author} on {seo}, with the wisdom behind the ruling."
+   ],
+   "hooks": [
+    "A Quran verse behind an Islamic ruling 📖",
+    "What the Quran says about this ruling ⚖️"
+   ]
+  },
+  "hadith": {
+   "niche_tags": [
+    "#fiqh",
+    "#hadith",
+    "#sunnah",
+    "#islamiclaw",
+    "#ahlussunnah"
+   ],
+   "seo_templates": [
+    "Fiqh from the Sunnah: {author} on {seo}, explained simply with one practical step.",
+    "Hadith and Islamic law: {author} on {seo}, following Ahl al-Sunnah and the four madhhabs.",
+    "Prophetic guidance on {seo}: a short hadith explained in one minute."
+   ],
+   "hooks": [
+    "A hadith that shaped Islamic law 📖",
+    "The Sunnah behind this ruling ⚖️"
+   ]
+  }
+ },
+ "ctas": [
+  "📌 Save this to remember the ruling.",
+  "💬 Share your answer below, I read every comment 🤍",
+  "📤 Send this to someone learning their deen."
+ ],
+ "follows": [
+  "Follow Ruqayyah Ahmed for daily fiqh made simple 📖",
+  "Follow for Shariah, justice & Islamic governance, the Ahl al-Sunnah way ⚖️",
+  "Follow to learn your deen one ruling at a time ✨"
+ ]
+}
