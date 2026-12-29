@@ -228,6 +228,14 @@ def run_once(cfg):
         raise SystemExit(f"Missing env values: {missing}. Fill in .env (see README).")
 
     db = store.PostedStore(cfg["storage"]["posted_db"])
+    if cfg.get("paused"):          # owner's switch: no Reel is made or posted until this is set back to false
+        print("⏸️  Posting is PAUSED (config.yaml -> paused: true). No Reel made or posted.")
+        if os.getenv("GITHUB_ACTIONS"):   # count this time slot as done, so GitHub doesn't retry it again and again
+            from datetime import datetime
+            db.data["last_post_at"] = datetime.now().astimezone().isoformat(timespec="seconds")
+            db.save()
+        _reply_comments(cfg, env, db, 20, {})   # still answer comments kindly
+        return
     skip = _cloud_guard(cfg, db)
     if skip:
         print(f"⏭️  Not posting this time: {skip}")

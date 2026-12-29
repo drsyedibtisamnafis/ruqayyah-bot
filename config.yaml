@@ -1,3 +1,6 @@
+# ---- PAUSE SWITCH: true = the bot makes and posts NOTHING (owner asked to check videos first) ----
+paused: true
+
 # =====================================================================
 # CONFIGURATION  (operational settings — safe to commit)
 # Secrets live in .env (see .env.example)
@@ -51,15 +54,16 @@ reel:
     lip_thick: 1.12            # lips 12% fuller while talking (same as her photo)
     ai_detail: 0.5             # puts her real skin texture back around the AI mouth (0 = off)
     lip_match_strength: 0.85   # 0 = off, 1 = exactly her photo's lip thickness
-    ai_frame_step: 2           # main pass: AI draws every 2nd lip frame (always finishes in time)
-    ai_fill: true              # then the AI also draws the in-between frames while time allows (most human lips)
+    ai_frame_step: 1           # every frame gets real AI lips (no blended in-between mouths = exact lip-sync)
+    ai_fill: false             # not needed: every frame is already drawn by the AI
     ai_fill_share: 0.65        # fill pass stops at 65% of ai_max_minutes (~110 min) so the post is never late
     ai_max_minutes: 170        # if the AI would take longer than this, use the simple mouth instead
     open_frac: 0.15            # how wide the mouth opens on loud sounds
-    head_motion: 1.0           # 0 = still head, 1 = natural nods and sway
-    head_move: 1.0             # her head moves on its own (nods, tilts, small turns); 0 = off, 1.5 = livelier
-    head_turn: 1.0             # right-left head turns: 0 = none, 1 = clear, 1.4 = big
-    camera_sway: 0.35
+    head_motion: 0.7           # calmer: small natural nods only
+    head_move: 0.5             # calm, small head movement (user: "moving too much, looks fake")
+    head_turn: 0.3             # only slight left-right turns
+    camera_sway: 0.08          # almost steady camera
+    body_move: 0.4             # calm body
     backdrop: "room"           # room = her own setting (library, study, podcast studio, courtyard...) changes with each look
     backdrop_blur: 0.006       # soft blur of the photo behind her (0 = sharp)
     backdrop_ids: [10, 11, 17, 28, 37, 54, 56, 82, 106, 110, 128, 152, 165, 189, 206, 213, 223, 235]   # free Unsplash photos (picsum.photos ids)          # gentle hand-held phone feel for the whole circle
