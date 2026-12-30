@@ -19,6 +19,8 @@ BASE = Path(__file__).resolve().parent
 os.chdir(BASE)
 t0 = time.time()
 cfg = yaml.safe_load(open("config.yaml"))
+if os.getenv("AI_MAX_MINUTES"):   # time left in this GitHub job (set by main.py)
+    cfg.setdefault("reel", {}).setdefault("avatar", {})["ai_max_minutes"] = float(os.environ["AI_MAX_MINUTES"])
 lib = ((cfg.get("source") or {}).get("quotes") or {}).get("library") or "quotes_library.json"
 q = random.choice(json.load(open(lib, encoding="utf-8")))
 print(f"quote: {q['q']} — {q['a']}")

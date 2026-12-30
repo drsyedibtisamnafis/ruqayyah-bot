@@ -217,6 +217,45 @@ def _post_stories(cfg, env, db, story, fb_ok, ig_id, ig_token):
     db.save()
 
 
+def _make_approval_video(cfg, db):
+    """While paused: make ONE test Reel per approval round (config: approval_video) and save it in the
+    repo folder preview/ so the owner can check it. Nothing is posted."""
+    tag = str(cfg.get("approval_video") or "")
+    if not tag or not os.getenv("GITHUB_ACTIONS") or db.data.get("approval_made") == tag:
+        return
+    import shutil, subprocess
+    print(f"🎬 Making the approval video ({tag}) - NOT posted")
+    left = _job_minutes_left(cfg) - 35          # keep time for building the video and saving it
+    if left < 60:
+        print(f"   only {left:.0f} min left in this run - the approval video will be made in the next run")
+        return
+    env = dict(os.environ, AI_MAX_MINUTES=str(int(min(left, float((cfg.get('reel') or {}).get('avatar', {}).get('ai_max_minutes', 280))))))
+    r = subprocess.run(["python", "-u", "test_reel.py"], env=env, capture_output=True, text=True, timeout=int(left + 30) * 60)
+    print(r.stdout[-6000:], r.stderr[-3000:])
+    src = Path("preview/test_reel.mp4")
+    if r.returncode != 0 or not src.exists():
+        print("   approval video failed")
+        return
+    if "AI lips not used" in r.stdout:            # not a fair test of the lips: try again next run
+        print("   AI lips were too slow this run - the approval video will be made again in the next run")
+        return
+    dst = Path(f"preview/approval_{tag}.mp4")
+    shutil.move(str(src), dst)
+
+    def git(*a):
+        return subprocess.run(["git", *a], capture_output=True, text=True, timeout=300)
+    git("config", "user.name", "quote-bot")
+    git("config", "user.email", "quote-bot@users.noreply.github.com")
+    git("add", "-f", str(dst))
+    git("commit", "-m", f"Approval video {tag} (not posted)")
+    git("pull", "--rebase")
+    p = git("push")
+    print(f"   approval video saved: {dst} (push {'OK' if p.returncode == 0 else 'failed: ' + p.stderr[-200:]})")
+    if p.returncode == 0:
+        db.data["approval_made"] = tag
+        db.save()
+
+
 def run_once(cfg):
     env = cfg["_env"]
     content = cfg["content"]
@@ -229,7 +268,8 @@ def run_once(cfg):
 
     db = store.PostedStore(cfg["storage"]["posted_db"])
     if cfg.get("paused"):          # owner's switch: no Reel is made or posted until this is set back to false
-        print("⏸️  Posting is PAUSED (config.yaml -> paused: true). No Reel made or posted.")
+        print("⏸️  Posting is PAUSED (config.yaml -> paused: true). No Reel posted.")
+        _make_approval_video(cfg, db)
         if os.getenv("GITHUB_ACTIONS"):   # count this time slot as done, so GitHub doesn't retry it again and again
             from datetime import datetime
             db.data["last_post_at"] = datetime.now().astimezone().isoformat(timespec="seconds")
